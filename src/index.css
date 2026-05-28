@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: 'Nunito Sans', sans-serif;
+    font-weight: 400;
+}
+
+@theme {
+    --color-accent: #546B41;
+    --color-bg: #fffefa;
+    --color-border: #3a3a3a;
+    --color-delete: #DA3434;
+    --color-muted: #757575;
+    --color-text: #444444;
+    --font-domine: 'Domine', serif;
+}
+
+@layer utilities {
+    .shadow-card {
+        box-shadow: rgba(68, 68, 68, 0.15) 0px 0px 1.7rem 0px;
+    }
+
+    .completed {
+      color: var(--color-muted);
+      text-decoration: line-through;
+    }
+}
